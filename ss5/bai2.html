@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let book = [];
+
+        let n = +prompt("Hôm nay có bao nhiêu cuốn sách bị trả muộn?");
+        for(let i = 0; i < n; i++){
+            let namebook = prompt("nhap ten sach muon thu: " + (i + 1));
+            book.push(namebook);
+        }
+
+        console.log("Tổng số sách trả muộn" + book.length);
+        
+        console.log("tất cả tên sách");
+        for(let i = 0; i < book.length; i++){
+            console.log((i + 1) + "-" + book[i]);
+        }
+        
+        let count = 0;
+
+        for(let i = 0; i < count.length; i++){
+            if(count[i].length > 20){
+                count++;
+            }
+        }
+
+        
+
+    </script>
+</body>
+</html>

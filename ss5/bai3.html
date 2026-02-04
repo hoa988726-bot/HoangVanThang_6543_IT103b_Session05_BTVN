@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let booksId = [];
+        let booksName = [];
+        let inventoryQuantity = [];
+
+        let n = +prompt("Có bao nhiêu loại sách cần kiểm tra bổ sung hôm nay");
+
+        for(let i = 0; i < n; i++){
+            let masach;
+            do {
+                masach = prompt(`Nhập mã sách thứ ${i + 1}:`);
+            } while(masach === "");
+
+            let  tensach;
+            do {
+                tensach = prompt(`Nhập ten sách thứ ${i + 1}:`);
+            } while(tensach === "");
+
+            let soluong;
+            do {
+                soluong = +prompt("Nhap so luong ton kho cua:" + tensach);
+            } while(isNaN (tensach) || tensach < 0);
+
+            booksId.push(masach);
+            booksName.push(tensach);
+            inventoryQuantity.push(soluong);
+        }
+
+    </script>
+</body>
+</html>

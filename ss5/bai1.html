@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        let books = [];
+         
+        let n = +prompt("Bạn muốn trả bao nhiêu cuốn sách");
+        for(let i = 0; i < n; i++){
+            let booksname = prompt("nhap ten sach thu " + (i + 1));
+            books.push(booksname);
+        }
+         console.log("Tong so sach da duoc tra: " + books.length);
+
+         console.log("danh sach da tra: ");
+         for(let i = 0; i < books.length; i++){
+            console.log((i + 1) + "." + books[i]);
+         }
+         
+         
+
+        
+
+    </script>
+</body>
+</html>
